@@ -20,7 +20,7 @@ The question: are payments needed, and which methods? For GitHub pull requests a
 | Copilot Business | Organizations | $19 per granted seat per month |
 | Copilot Enterprise | Organizations | $39 per granted seat per month |
 
-Checked on 17 December 2026 on [github.com/pricing](https://github.com/pricing) and [GitHub's Copilot plans page](https://docs.github.com/en/copilot/get-started/plans). Neither page shows a date for its figures, so recheck on Saturday before the deck is built.
+Checked on 17 December 2026 on [github.com/pricing](https://github.com/pricing) and [GitHub's Copilot plans page](https://docs.github.com/en/copilot/get-started/plans). Neither page shows a date for its figures, so we say "as of 17 December 2026" wherever we use them.
 
 **Where the free plan stops.** The pricing page lists `Pull requests` as included in Free, Team and Enterprise. `Repository rules` and `Code owners` are marked "Public repositories" for Free and "Included" for Team and Enterprise. In plain words: on the free plan, the rules that force a review before a merge apply to public repositories only, and an organization pays for them on private repositories. That is the line between free and paid for pull requests.
 
@@ -44,4 +44,4 @@ Since the product we describe is GitHub pull requests, our team decision is:
 - **No payment is built or needed** for the feature we study. It is free.
 - **Payment exists upstream** in the plans and Copilot above. If we had to choose a method for a similar product serving students and teams, we would offer a card for individuals and an invoice for organizations, following GitHub's split between unmanaged and managed accounts.
 
-*Open point:* recheck the prices once on Saturday, and read the Copilot Business and Enterprise rows for code review and summaries.
+*Limit:* we did not read the Copilot Business and Enterprise rows for code review and summaries, so we make no claim about them.
