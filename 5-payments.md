@@ -10,9 +10,21 @@ The question: are payments needed, and which methods? For GitHub pull requests a
 
 | What | Who pays | How it is charged |
 |---|---|---|
-| Free | Individuals, public repositories | $0 |
-| Team and Enterprise | Organizations | Per user per month. We saw Team at $4 and Enterprise at $21 per user per month on a pricing page snapshot that was old, **so check [github.com/pricing](https://github.com/pricing) before using any number** |
-| Copilot | Individuals, businesses | Free, Pro, Pro+, Business and Enterprise tiers (about $0, $10, $39, $19 and $39 per month when we searched on 17 December; recheck on [GitHub's Copilot plans page](https://docs.github.com/en/copilot/get-started/plans)). Higher tiers include AI credits and usage-based billing |
+| Free | Individuals and organizations | $0. Includes pull requests and unlimited public and private repositories |
+| Team | Organizations | $4 per user per month |
+| Enterprise | Organizations | $21 per user per month |
+| Copilot Free and Student | Individuals | Free |
+| Copilot Pro | Individuals | $10 per month |
+| Copilot Pro+ | Individuals | $39 per month |
+| Copilot Max | Individuals | $100 per month |
+| Copilot Business | Organizations | $19 per granted seat per month |
+| Copilot Enterprise | Organizations | $39 per granted seat per month |
+
+Checked on 17 December 2026 on [github.com/pricing](https://github.com/pricing) and [GitHub's Copilot plans page](https://docs.github.com/en/copilot/get-started/plans). Neither page shows a date for its figures, so recheck on Saturday before the deck is built.
+
+**Where the free plan stops.** The pricing page lists `Pull requests` as included in Free, Team and Enterprise. `Repository rules` and `Code owners` are marked "Public repositories" for Free and "Included" for Team and Enterprise. In plain words: on the free plan, the rules that force a review before a merge apply to public repositories only, and an organization pays for them on private repositories. That is the line between free and paid for pull requests.
+
+**AI.** Copilot pull request summaries are not included in Copilot Free and are included in Pro and Pro+. Code review is included in Pro and Pro+, and in Free only as "Review selection" in VS Code. We did not read the pages for Business and Enterprise on this point, so we do not claim anything for them. (Read from a summary of the page, so check the exact wording on the plans page before the presentation.)
 
 ## Which methods?
 
@@ -32,4 +44,4 @@ Since the product we describe is GitHub pull requests, our team decision is:
 - **No payment is built or needed** for the feature we study. It is free.
 - **Payment exists upstream** in the plans and Copilot above. If we had to choose a method for a similar product serving students and teams, we would offer a card for individuals and an invoice for organizations, following GitHub's split between unmanaged and managed accounts.
 
-*Open point:* any number above that we did not verify on GitHub's own pages must be checked before Sunday. Update this file with what you see.
+*Open point:* recheck the prices once on Saturday, and read the Copilot Business and Enterprise rows for code review and summaries.

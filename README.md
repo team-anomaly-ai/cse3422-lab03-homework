@@ -13,15 +13,15 @@ We present this as a presentation on **Sunday 20 December 2026**, together with 
 | 1. Tear down one app we use every day | [1-teardown-github-pull-request.md](1-teardown-github-pull-request.md) | Done. Nazha checked it live on 17 December, with two screenshots. Others: read it and fix what is wrong |
 | 2. Talk to three potential users | [2-user-interviews.md](2-user-interviews.md) | **Not done.** Questions and three empty note sheets in [interviews/](interviews/). A real conversation each |
 | 3. Fill in the product canvas | [3-product-canvas.md](3-product-canvas.md) | Draft. Every box is a hypothesis until the interviews are in |
-| 4. Sketch modules and main screens | [4-modules-and-screens.md](4-modules-and-screens.md) | Draft with modules, navigation, core flow, where AI fits and two screenshots |
-| 5. Decide on payments | [5-payments.md](5-payments.md) | Draft from GitHub's documentation. Prices to be checked |
+| 4. Sketch modules and main screens | [4-modules-and-screens.md](4-modules-and-screens.md) | Done, except two states we could not capture (loading, blocked merge box). Core flow and AI are marked on real screenshots |
+| 5. Decide on payments | [5-payments.md](5-payments.md) | Prices and Copilot plans checked on GitHub's own pages on 17 December. Recheck once on Saturday |
 | Presentation | [6-presentation.md](6-presentation.md) | Plan only. The deck is built after the interviews |
 
 ## Who does what
 
 | Who | Owns | What to do |
 |---|---|---|
-| Tonni | Item 4, and interview 1 (an author) | Add screenshots of the list view and `Files changed` with the core flow and AI spots marked. Fix anything in the file that does not match the real page |
+| Tonni | Item 4, and interview 1 (an author) | Read item 4 (the screenshots with the core flow and AI marked are already added) and fix anything that does not match the real page |
 | Mahadi | Item 3 boxes 5 and 6, and interview 2 (a reviewer) | Read all of item 3, then rewrite boxes 5 and 6 in your words. Check against the AI notes in item 4 |
 | Nazha | Item 1, and interview 3 (a maintainer or team lead) | Read the new "What works well" and "What we would change" sections and correct them. Add loading and blocked states if you can capture them |
 | Maruf | Item 3 boxes 1 to 4, 7 and 8, item 5 and the deck | Rewrite those boxes after the interviews. Verify the payment numbers on GitHub's pages. Build the deck on Saturday |

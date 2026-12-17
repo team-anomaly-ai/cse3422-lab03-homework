@@ -66,6 +66,18 @@ Sources are in [item 3](3-product-canvas.md).
 
 ![GitHub PR #35 timeline](images/pr-35-timeline.png)
 
-**Core flow and AI on the screens:** the core flow runs list, overview, `Files changed`, `Submit review`, merge box. AI appears in two places: the description box (summary) and the `Reviewers` sidebar (Copilot as a reviewer).
+### Core flow and AI marked on the real screens (captured 17 December 2026)
 
-*To add before Sunday (optional):* screenshots of the list view and the `Files changed` view, with the core flow and AI spots marked on top. We captured only the two above on 17 December.
+Numbers 1 to 6 are the core flow. Orange boxes are where AI shows up.
+
+**List, steps 1 to 3** (1 `Pull requests` tab, 2 the `Review requests` filter, 3 open a pull request). AI: the `Chat with Copilot` button in the header.
+
+![Pull request list with the core flow and AI marked](images/screen-1-pr-list-marked.png)
+
+**Files changed, steps 4 to 6** (4 `Files changed` tab, 5 `Viewed` on each file, 6 `Submit review`). AI: an `Ask about this diff` button on every file.
+
+![Files changed with the core flow and AI marked](images/screen-2-files-changed-marked.png)
+
+So AI appears in four places: the header chat, `Ask about this diff` on a file, the summary in the description box, and Copilot in the `Reviewers` sidebar. The merge is never done by AI.
+
+Not captured (add if you can before Sunday): the loading state and an open pull request with a blocked merge box.
