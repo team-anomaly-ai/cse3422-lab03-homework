@@ -10,7 +10,7 @@ Three people who use GitHub pull requests, in different roles, so we hear differ
 2. **A reviewer:** someone who reads and approves or rejects other people's pull requests ([Mahadi](interviews/interview-2-reviewer.md)).
 3. **A maintainer or team lead:** someone who decides what gets merged in a team repository, or uses GitHub at work ([Nazha](interviews/interview-3-maintainer.md)).
 
-Pick people outside our team. Teammates already told us in the teardown how they use it. If you cannot reach someone in the role, say which role was missing and why.
+**We interview each other.** All four of us use pull requests every day, so we are real users of the product. Each member is interviewed by a different member (not by themselves), answers about their own real, recent experience, and the interviewer writes the answers down in the interviewee's words. Notes stay role-only, as below. We say this openly in the presentation: the three interviews are with members of our own team, not outside users, and that is a limit of this homework. If you can also talk to someone outside the team, add it as a bonus note.
 
 ## Rules for the conversation
 
