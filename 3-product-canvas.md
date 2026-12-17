@@ -31,27 +31,41 @@ A collaboration and workflow tool inside a code hosting platform. Modules (detai
 
 ## 5. Features
 
-| Priority | Feature |
-|---|---|
-| Must | Open a pull request from a branch. Review the diff and comment on lines. Approve or request changes. Merge with a clear record of who did what |
-| Should | Automated checks that must pass. A mention or email that tells a person it is their turn. A revert path after a bad merge. Stale-approval dismissal after new commits |
-| Could | Review progress (`Viewed`). Task lists. A way to learn the flow inside the page, since newcomers learned it from friends and videos |
-| Not now (for us) | Anything we would add ourselves. We are not building GitHub: this canvas describes the existing product as a product |
+"Must" means the flow breaks without it. "Should" means it clearly helps and someone told us so. "Could" means we saw it on the page, but nobody was asked. The last column says what the feature rests on.
 
-*Mahadi rewrites boxes 5 and 6 in his own words.*
+| Priority | Feature | What it rests on |
+|---|---|---|
+| Must | Open a pull request from a branch, with a description | The first steps of the core flow (item 4, steps 1 to 3) |
+| Must | Review the change: read the diff, comment on lines, approve or request changes | The reviewers (I2, I3) described this as their job: go through each change and approve or reject it with a comment |
+| Must | Merge, with a record of who did what | All three described a person deciding, and everyone being able to see it (box 3) |
+| Should | Automated checks shown on the page | A failed check is what people fix with AI help (I1, I2, I3). The Checks tab is in item 4 |
+| Should | A signal that it is someone's turn (an email or a mention) | All three said a signal reaches them. We did not ask whether it ever comes late |
+| Should | A way back after a bad merge (revert) | I2 and I3 described going back to the last working commit |
+| Should | Old approvals dismissed after new commits | **Not tested.** Nobody mentioned it. It stays here from our own first guess |
+| Could | `Viewed` marks on files, and task lists | We saw them on the page (item 4). Nobody was asked |
+| Could | Help to learn the flow inside the page | Newcomers learned it from friends and videos (I1, I2), or searched for answers (I3) |
+| Not now | Anything we would add ourselves | We describe the product as it is. We are not building it |
 
 ## 6. Where AI helps
 
-| Step | What the AI does | What a person does |
-|---|---|---|
-| Description | Copilot can write a pull request summary on demand | The author reads and edits it |
-| Review | Copilot code review can be added as a reviewer and leaves comments marked High, Medium or Low | A person decides. A Copilot review is a comment and does not count as a required approval |
-| Fixing | **From interviews:** people ask AI to help fix comments and failed checks (I1, I2, I3) | The person applies and checks the fix |
-| Merge | Nothing. The AI does not merge | The reviewer and author |
+AI shows up in four places on the page (item 4) and in one more place that we only know from the interviews. In every one of them the AI offers something and a person decides.
 
-**From the interviews:** all three use AI on pull requests and call it common. Two mention Copilot by name, and one of them said it does not always work well. That supports a design where AI helps and a person decides.
+| Where | What the AI does | What a person does | How we know |
+|---|---|---|---|
+| The description box | Copilot writes a pull request summary when asked. Not in Copilot Free | The author reads and edits it | Item 4, and GitHub's documentation below |
+| The `Reviewers` sidebar | Copilot can be added as a reviewer. It leaves a comment-type review, marked High, Medium or Low | A person approves and merges. A Copilot review does not count as a required approval | Item 4, GitHub's documentation, and Copilot as a reviewer on `#42` |
+| A file in `Files changed` | There is an `Ask about this diff` button on every file | The reviewer decides what to do with the answer | Seen on the screen (item 4, screenshot 2). **We did not test what it answers** |
+| The page header | There is a `Chat with Copilot` button | Not known | Seen on the screen (item 4, screenshot 1). **We did not test what it does** |
+| Fixing comments and failed checks | People ask AI to help fix them (I1, I2, I3) | The person applies the fix and checks it | The interviews only. We did not see where on the page they do it |
+| Merge | Nothing. The AI never merges | The reviewer and the author | Item 4 |
+
+**What the interviews add.** All three use AI on pull requests and call it common. Two name Copilot, and one of them said it does not always work well. Three people is a small sample, so this is a hint, not proof. It fits a design where AI helps and a person decides.
+
+**Check against item 4.** Box 6 now lists all four AI places that item 4 shows in its last paragraph. The shorter "Where AI fits" list higher up in item 4 names only two and says "nowhere else". That list and the last paragraph disagree, and Tonni owns item 4.
 
 Sources: GitHub's documentation for [Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) and [Copilot pull request summaries](https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary). On our repository we saw Copilot appear as a reviewer with a comment icon on `#42`.
+
+*Boxes 5 and 6 were drafted with an AI assistant (Claude Code) from the interviews and item 4, using only facts already in these files.*
 
 ## 7. Money
 
