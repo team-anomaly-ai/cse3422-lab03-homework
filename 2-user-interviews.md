@@ -7,10 +7,10 @@
 Three people who use GitHub pull requests, in different roles, so we hear different problems:
 
 1. **An author:** a student or junior developer who sends pull requests and waits for review ([Maruf interviewed a friend](interviews/interview-1-author.md)).
-2. **A reviewer:** someone who reads and approves or rejects other people's pull requests ([Mahadi](interviews/interview-2-reviewer.md)).
+2. **A reviewer:** someone who reads and approves or rejects other people's pull requests ([Maruf interviewed a friend](interviews/interview-2-reviewer.md)).
 3. **A maintainer or team lead:** someone who decides what gets merged in a team repository, or uses GitHub at work ([Nazha](interviews/interview-3-maintainer.md)).
 
-Pick people outside our team. Teammates already told us in the teardown how they use it. If you cannot reach someone in the role, say which role was missing and why. Interview 1 is done by Maruf; the other roles are still open.
+Pick people outside our team. Teammates already told us in the teardown how they use it. If you cannot reach someone in the role, say which role was missing and why. Interviews 1 and 2 are done by Maruf; interview 3 is still open.
 
 ## Rules for the conversation
 
