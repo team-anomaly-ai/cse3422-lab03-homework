@@ -47,8 +47,11 @@ The author's path: push a branch, open the pull request, wait for review, answer
 ## Where AI fits
 
 - **Pull request summary:** Copilot writes a description on demand, in the description box. The author edits it. Not available in Copilot Free.
-- **Code review:** Copilot is added in the `Reviewers` sidebar and leaves a comment-type review, marked High, Medium or Low. It does not count towards required approvals. It is a person who approves and merges.
-- Nowhere else in the flow. The merge is always a human decision.
+- **Code review:** Copilot is added in the `Reviewers` sidebar and leaves a comment-type review, marked High, Medium or Low. It does not count towards required approvals.
+- **Ask about this diff:** a button on every file in `Files changed`. We did not test what it answers.
+- **Chat with Copilot:** a button in the page header. We did not test what it does.
+- **Fixing:** people also ask AI outside the page to fix comments and failed checks (all three interviewees). We did not see where on the page they do it.
+- It is a person who approves and merges. The merge is never done by AI.
 
 Sources are in [item 3](3-product-canvas.md).
 

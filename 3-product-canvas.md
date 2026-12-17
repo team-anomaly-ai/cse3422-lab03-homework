@@ -61,7 +61,7 @@ AI shows up in four places on the page (item 4) and in one more place that we on
 
 **What the interviews add.** All three use AI on pull requests and call it common. Two name Copilot, and one of them said it does not always work well. Three people is a small sample, so this is a hint, not proof. It fits a design where AI helps and a person decides.
 
-**Check against item 4.** Box 6 now lists all four AI places that item 4 shows in its last paragraph. The shorter "Where AI fits" list higher up in item 4 names only two and says "nowhere else". That list and the last paragraph disagree, and Tonni owns item 4.
+**Check against item 4.** Item 4 now lists the same four places on the page, plus fixing, so the two files agree.
 
 Sources: GitHub's documentation for [Copilot code review](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review) and [Copilot pull request summaries](https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary). On our repository we saw Copilot appear as a reviewer with a comment icon on `#42`.
 
@@ -69,7 +69,7 @@ Sources: GitHub's documentation for [Copilot code review](https://docs.github.co
 
 ## 7. Money
 
-Pull requests are included in every GitHub plan, so the three people we asked pay nothing for them. **We did not ask anyone about money**, so there is no interview evidence for or against paying. GitHub earns from per-user plans for organizations and from Copilot (prices in [5-payments.md](5-payments.md)). Status: unchanged, a hypothesis from GitHub's own pages.
+Pull requests are included in every GitHub plan, so using them costs nothing extra. **We did not ask anyone about money**, so there is no interview evidence for or against paying. GitHub earns from per-user plans for organizations and from Copilot (prices in [5-payments.md](5-payments.md)). Status: unchanged, a hypothesis from GitHub's own pages.
 
 ## 8. Proof (what would show the feature works)
 
