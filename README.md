@@ -2,6 +2,8 @@
 
 Team Anomaly (Maruf, Tonni, Mahadi, Nazha). This repository is separate from our course project. It holds the Class 03 homework, "from software to a product people love", which we apply to **one app people use every day: the GitHub pull request page.**
 
+Using an AI assistant? It reads [AGENTS.md](AGENTS.md) first. This repository is **not** about Shetu: Shetu stays in `tonni19/shetu`.
+
 We present this as a presentation on **Sunday 20 December 2026**, together with a project update. Everything must be pushed by **Saturday 19 December**, so the deck can be built from the final files.
 
 ## The five items
