@@ -2,7 +2,7 @@
 
 Interviewed by: Maruf
 
-**Status: answers in. Left to do:** ask permission to quote one line, and offer to read the notes back. Only what the person actually said is written here; our own reading is marked as ours.
+**Status: done. Quote permission was not reported, so treat it as no: the deck must not quote this person.** Only what the person actually said is written here; our own reading is marked as ours.
 
 | Field | Notes |
 |---|---|
