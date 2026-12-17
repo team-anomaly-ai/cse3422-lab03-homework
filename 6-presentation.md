@@ -1,6 +1,6 @@
 # Presentation plan, Sunday 20 December 2026
 
-The instructor said each team presents its submission as a presentation on 20 December 2026, and shares a project update the same day. **Length and format are not given anywhere we have seen.** Ask the instructor, then trim or extend this plan.
+The instructor said each team presents its submission as a presentation on 20 December 2026, and shares a project update the same day. **The deck is built: [presentation/GitHub-PR-Class-03.pptx](presentation/GitHub-PR-Class-03.pptx), 8 slides with speaker notes.** **Length and format are not given anywhere we have seen.** Ask the instructor, then trim or extend this plan.
 
 ## Slides (about 8, one message each)
 
@@ -9,7 +9,7 @@ The instructor said each team presents its submission as a presentation on 20 De
 | 1 | Title | GitHub pull requests as a product. Team and date | Maruf |
 | 2 | The app and why | Why we picked the pull request page and who uses it | Maruf |
 | 3 | Teardown | Navigation, core flow and the best two UX details, with a screenshot | Nazha |
-| 4 | What three users told us | One slide per finding, with a short role-only quote. Built from the real interview notes only | Tonni, Mahadi, Nazha, one each |
+| 4 | What three users told us | Three counts and the limits, from the real interview notes only | Maruf (he did the interviews) |
 | 5 | Product canvas | The eight boxes on one page, with what the interviews confirmed or changed | Mahadi |
 | 6 | Modules, navigation and core flow | The diagram from item 4 | Tonni |
 | 7 | Where AI fits | Summary and Copilot review, and the human at merge | Mahadi |
@@ -19,6 +19,6 @@ The project update (the Shetu work) is a separate part of the same session and i
 
 ## Rules for the deck
 
-- Slide 4 stays empty until the interviews are done. Do not put a placeholder quote.
+- Slide 4 is built from the three interviews, paraphrased. Nobody agreed to be quoted, so do not add a quote.
 - Every number on a slide comes from a file in this repository, and every file number was checked against GitHub's own page.
 - Rehearse once on Saturday evening with a timer.
