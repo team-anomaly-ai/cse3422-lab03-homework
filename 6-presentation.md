@@ -6,8 +6,8 @@ The instructor said each team presents its submission as a presentation on 20 De
 
 | # | Slide | What it says | Who speaks | Time |
 |---|---|---|---|---|
-| 1 | Title | GitHub pull requests as a product. Team and date | Maruf | 20 s |
-| 2 | The app and why | Why we picked the pull request page and who uses it | Maruf | 40 s |
+| 1 | Title | Our app is GitHub; our study is its pull request page. Team and date | Maruf | 20 s |
+| 2 | The app and the study | The app is GitHub; why we studied the pull request page, who uses it and the job it does | Maruf | 40 s |
 | 4 | What three users told us | Three counts and the limits, from the real interview notes only | Maruf (he did the interviews) | 60 s |
 | 3 | Teardown | What works, and what we would change, with a screenshot | Nazha | 70 s |
 | 8 | Payments | Free for the feature, paid per user and Copilot around it, with the methods | Nazha | 50 s |

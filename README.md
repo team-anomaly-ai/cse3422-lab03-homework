@@ -1,6 +1,6 @@
-# CSE 3422 Lab 03 homework: GitHub pull requests as a product
+# CSE 3422 Lab 03 homework: GitHub as a product, studying its pull request page
 
-Team Anomaly (Maruf, Tonni, Mahadi, Nazha). This repository is separate from our course project. It holds the Class 03 homework, "from software to a product people love", which we apply to **one app people use every day: the GitHub pull request page.**
+Team Anomaly (Maruf, Tonni, Mahadi, Nazha). This repository is separate from our course project. It holds the Class 03 homework, "from software to a product people love", which we apply to **one app people use every day: GitHub. Our study is its pull request page**, the part where a team decides what goes in.
 
 Using an AI assistant? It reads [AGENTS.md](AGENTS.md) first. This repository is **not** about Shetu: Shetu stays in `tonni19/shetu`.
 

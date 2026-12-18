@@ -1,6 +1,6 @@
 # Item 1: Teardown of the GitHub pull request page
 
-**The app:** GitHub, and in particular the pull request list, the pull request page (conversation, tabs, files changed, checks, timeline and merge box) and the error page. Every change in our course project goes through a pull request, so we use it every day.
+**The app:** GitHub. **The part we studied:** the pull request list, the pull request page (conversation, tabs, files changed, checks, timeline and merge box) and the error page. Every change in our course project goes through a pull request, so we use it every day.
 
 **Who checked it:** Nazha opened the live pages and checked every row on **17 December 2026** (open PR list, closed PR list, merged PR `#35` with its timeline and `Files changed`, closed PR `#42`, and a page that does not exist, `/pull/999999`). The pages belong to our own course repository. Things we could not trigger live are marked as not captured instead of being guessed.
 
