@@ -83,6 +83,10 @@ Numbers 1 to 6 are the core flow. Orange boxes are where AI shows up.
 
 So AI appears in four places: the header chat, `Ask about this diff` on a file, the summary in the description box, and Copilot in the `Reviewers` sidebar. The merge is never done by AI.
 
-Not captured (add if you can before Sunday): the loading state and an open pull request with a blocked merge box.
+### The merge box, blocked (captured 19 December 2026, pull request `#74` in the course repository)
 
-**To check before Sunday:** screenshot 1 shows `Open 1` and a `Pull requests 1` badge, while the teardown (item 1) says no open pull request existed on 17 December. Both may be true if that one was opened after Nazha's check. Look at the live list: if a pull request is open, capture its merge box and replace this note.
+![Merge box of an open pull request: review requested, Merge pull request greyed out, one approval still required](images/pr-74-merge-box.png)
+
+What the screenshot shows: `Review requested` with `Your review has been requested as a code owner`, a `Start your review` button, and a greyed-out `Merge pull request` button. Under it three summaries: `Checks` (a full green bar), `Comments`, and `Approvals` with `1 still required`. So the merge button stays off until a person approves, even when the checks are green. The right sidebar lists `Copilot` (with a `Request` link) and one person with a pending yellow dot under `Reviewers`.
+
+Not captured: the loading state.
