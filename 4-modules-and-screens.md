@@ -7,7 +7,7 @@ Everything here describes the GitHub pull request feature as it works today (liv
 | Module | What it is for | Screen |
 |---|---|---|
 | List | Find pull requests: open, closed, authored by me, review requests | Pull request list |
-| Conversation | The description, comments, reviewers and the event timeline | Pull request overview |
+| Conversation | The description, comments, reviewers and the event timeline. Labelled `Overview` in the newer layout (seen on PR `#52`) | Pull request overview |
 | Commits | The commits that make up the change | Commits tab |
 | Checks | Automated tests and their results | Checks tab |
 | Files changed | The diff, inline comments, `Viewed` marks, `Submit review` | Diff view |
@@ -27,14 +27,14 @@ flowchart TD
     Overview --> Merge["Merge box"]
 ```
 
-Two levels of tabs: the repository tabs (`Code`, `Issues`, `Pull requests`, `Agents`, `Actions`, `Projects`, `Wiki`, `Security and quality`, `Insights`, `Settings`) and, inside a pull request, `Conversation`, `Commits`, `Checks`, `Files changed`. The list has its own sidebar (`Authored by me`, `Assigned to me`, `Involves me`, `Review requests`).
+Two levels of tabs: the repository tabs (`Code`, `Issues`, `Pull requests`, `Agents`, `Actions`, `Projects`, `Wiki`, `Security and quality`, `Insights`, `Settings`) and, inside a pull request, `Conversation`, `Commits`, `Checks`, `Files changed`. On PR `#52` (screenshot 2) the first tab is called `Overview` instead of `Conversation`, so GitHub shows both names depending on the layout. The list has its own sidebar (`Authored by me`, `Assigned to me`, `Involves me`, `Review requests`).
 
 ## Core flow
 
 The reviewer's path, about 7 to 8 clicks:
 
 1. `Pull requests` tab.
-2. Open the pull request (or filter by `Review requests`).
+2. Open the pull request (or filter by `Review requests`). In screenshot 1 the search box shows `is:pr is:closed`, so the screenshot marks where the `Review requests` filter is, it does not show it applied.
 3. `Files changed`.
 4. Read the diff, tick `Viewed`, add inline comments.
 5. `Submit review`, choose approve, comment or request changes.
@@ -47,7 +47,7 @@ The author's path: push a branch, open the pull request, wait for review, answer
 ## Where AI fits
 
 - **Pull request summary:** Copilot writes a description on demand, in the description box. The author edits it. Not available in Copilot Free.
-- **Code review:** Copilot is added in the `Reviewers` sidebar and leaves a comment-type review, marked High, Medium or Low. It does not count towards required approvals.
+- **Code review:** Copilot is added in the `Reviewers` sidebar and leaves a comment-type review, marked High, Medium or Low. It does not count towards required approvals. (The High, Medium or Low marks and the approval rule come from GitHub's documentation, linked in item 3. On `#42` we only saw Copilot listed as a reviewer with a comment icon.)
 - **Ask about this diff:** a button on every file in `Files changed`. We did not test what it answers.
 - **Chat with Copilot:** a button in the page header. We did not test what it does.
 - **Fixing:** people also ask AI outside the page to fix comments and failed checks (all three interviewees). We did not see where on the page they do it.
@@ -84,3 +84,5 @@ Numbers 1 to 6 are the core flow. Orange boxes are where AI shows up.
 So AI appears in four places: the header chat, `Ask about this diff` on a file, the summary in the description box, and Copilot in the `Reviewers` sidebar. The merge is never done by AI.
 
 Not captured (add if you can before Sunday): the loading state and an open pull request with a blocked merge box.
+
+**To check before Sunday:** screenshot 1 shows `Open 1` and a `Pull requests 1` badge, while the teardown (item 1) says no open pull request existed on 17 December. Both may be true if that one was opened after Nazha's check. Look at the live list: if a pull request is open, capture its merge box and replace this note.

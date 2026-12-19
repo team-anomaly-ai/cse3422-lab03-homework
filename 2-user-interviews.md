@@ -1,6 +1,6 @@
 # Item 2: Talk to three potential users
 
-**Status: not done yet.** This file holds the questions and an empty note sheet for each conversation. Fill in the real notes after you talk to real people. Do not write notes for conversations that did not happen, and do not write what you expect someone to say.
+**Status: done.** Maruf held all three conversations on 17 December 2026 and the notes are in [interviews/](interviews/). This file keeps the questions we used and the rules. The rule still stands for anyone who adds an interview: do not write notes for a conversation that did not happen, and do not write what you expect someone to say.
 
 ## Who to talk to
 
@@ -37,6 +37,6 @@ Pick people outside our team. Teammates already told us in the teardown how they
 
 One file per conversation, so nobody edits the same file:
 
-- [Interview 1, an author](interviews/interview-1-author.md) (Tonni)
-- [Interview 2, a reviewer](interviews/interview-2-reviewer.md) (Mahadi)
-- [Interview 3, a maintainer or team lead](interviews/interview-3-maintainer.md) (Nazha)
+- [Interview 1, an author](interviews/interview-1-author.md) (Maruf)
+- [Interview 2, a reviewer](interviews/interview-2-reviewer.md) (Maruf)
+- [Interview 3, a person who reviews many pull requests](interviews/interview-3-reviewer-queue.md) (Maruf). A maintainer or team lead was not confirmed
