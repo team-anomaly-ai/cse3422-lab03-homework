@@ -8,12 +8,12 @@ These are drafts for you to make your own. Read your part aloud, change any word
 
 | Order | Member | Slides | Topic | Estimated time |
 |---|---|---|---|---|
-| 1 | Tonni | 1, 2, 3, 4 | Title, the app and the study, modules and navigation, core flow (item 4) | about 185 s |
-| 2 | Nazha | 5, 6 | Teardown (item 1), payments (item 5) | about 145 s |
-| 3 | Mahadi | 7, 8 | Product canvas (item 3), where AI fits (box 6) | about 150 s |
-| 4 | Maruf | 9 | The three interviews (item 2), limits and wrap-up | about 85 s |
+| 1 | Tonni | 1, 2, 3 | Title, the app and the study, modules and navigation | about 125 s |
+| 2 | Nazha | 4, 5 | Core flow, teardown | about 140 s |
+| 3 | Mahadi | 6, 7 | Payments, product canvas | about 145 s |
+| 4 | Maruf | 8, 9 | Where AI fits, the three interviews, limits and wrap-up | about 160 s |
 
-Times are estimates from the word count at a calm pace (about 150 words a minute): 9 min 25 s in all. The plan was about 2 minutes per member, and the speeches run a little over. Rehearse with a timer. If the instructor gives a shorter time, trim slide 3 and slide 5 first. The project update (the Shetu work) is a separate part of the session and is not covered here.
+Times are estimates from the word count at a calm pace (about 150 words a minute): 9 min 30 s in all. The slides are split so each member speaks for about the same time, 2 to 2.5 minutes. Rehearse with a timer. If the instructor gives a shorter time, trim slide 3 and slide 5 first. The project update (the Shetu work) is a separate part of the session and is not covered here.
 
 ## Rules for all four
 
@@ -24,9 +24,9 @@ Times are estimates from the word count at a calm pace (about 150 words a minute
 
 ## Tonni
 
-**Slides 1, 2, 3, 4. About 185 seconds.**
+**Slides 1, 2, 3. About 125 seconds.**
 
-You open the talk. Hand over to Nazha at the end of slide 4: 'Nazha will now take you through the teardown.'
+You open the talk. Hand over to Nazha at the end of slide 3: 'Nazha will now show you how you move through it.'
 
 ### Slide 1: Title (about 30 seconds)
 
@@ -62,7 +62,13 @@ In four steps: the author opens it from a branch, a reviewer reads the files cha
 
 First, the parts of the product. There are six modules. The list, where you find pull requests. The conversation, with the description, comments and timeline. Commits. Checks, where the automated tests report. Files changed, which is the diff, with inline comments and a Submit review button. And the merge box at the bottom of the overview.
 
-Navigation has two levels of tabs. First the ten repository tabs, from Code to Settings. Then, inside a pull request, four more: Conversation, Commits, Checks and Files changed. In the newer layout we saw on one page, the first of those is called Overview. The list also has its own sidebar, with Authored by me, Assigned to me, Involves me and Review requests.
+Navigation has two levels of tabs. First the ten repository tabs, from Code to Settings. Then, inside a pull request, four more: Conversation, Commits, Checks and Files changed. In the newer layout we saw on one page, the first of those is called Overview. The list also has its own sidebar, with Authored by me, Assigned to me, Involves me and Review requests. Nazha will now show you how you move through it.
+
+## Nazha
+
+**Slides 4, 5. About 140 seconds.**
+
+Hand over to Mahadi at the end of slide 5: 'Mahadi will take payments.'
 
 ### Slide 4: Core flow (item 4) (about 60 seconds)
 
@@ -72,19 +78,13 @@ Navigation has two levels of tabs. First the ten repository tabs, from Code to S
 
 **Say:**
 
-Now the core flow, from a reviewer's side. It is about 7 to 8 clicks, and we counted it on closed and merged pull requests.
+Thank you, Tonni. Now the core flow, from a reviewer's side. It is about 7 to 8 clicks, and we counted it on closed and merged pull requests.
 
 On the first screen: step 1, the Pull requests tab. Step 2, the Review requests filter in the sidebar. Step 3, open a pull request. On the second screen: step 4, Files changed. Step 5, tick Viewed on each file. Step 6, Submit review. Then wait for the checks, merge and confirm, and if you want, delete the branch.
 
 The author's path: push a branch, open the pull request, wait, answer comments with new commits, which may dismiss earlier approvals, and merge once everything is green. The orange boxes are where AI shows up on these real screens. The merge itself is never done by AI.
 
-One thing we did not capture: the loading state. Nazha will now take you through the teardown.
-
-## Nazha
-
-**Slides 5, 6. About 145 seconds.**
-
-Hand over to Mahadi at the end of slide 6: 'Mahadi will continue.'
+One thing we did not capture: the loading state. Next, the teardown.
 
 ### Slide 5: Teardown (item 1) (about 80 seconds)
 
@@ -94,7 +94,7 @@ Hand over to Mahadi at the end of slide 6: 'Mahadi will continue.'
 
 **Say:**
 
-Thank you, Tonni. I checked the live pages on 17 December: the open and closed lists, a merged pull request, a closed one, and a page that does not exist. Three things GitHub does well, and one thing we would change.
+I checked the live pages on 17 December: the open and closed lists, a merged pull request, a closed one, and a page that does not exist. Three things GitHub does well, and one thing we would change.
 
 First, it says what a review is waiting for. In the list, our closed pull request number 42 shows "Review required" beside the title instead of hiding the reason. On an open pull request, number 74, the merge button is greyed out and the box says one approval is still required, even though the checks are green.
 
@@ -102,7 +102,13 @@ Second, it cancels a stale approval. On number 35, new commits dismissed an earl
 
 Third, a person stays in charge. Every request, approval and merge is a timeline entry with a name and a time. Copilot only comments.
 
-What we would change: the first day is crowded. Ten repository tabs, four pull request tabs, and a sidebar with seven sections. And the 404 page jokes instead of telling you what happened. We did not capture a loading state.
+What we would change: the first day is crowded. Ten repository tabs, four pull request tabs, and a sidebar with seven sections. And the 404 page does not say what happened or what to do next. We did not capture a loading state. Mahadi will take payments.
+
+## Mahadi
+
+**Slides 6, 7. About 145 seconds.**
+
+Hand over to Maruf at the end of slide 7: 'Maruf will take it from here.'
 
 ### Slide 6: Payments (item 5) (about 65 seconds)
 
@@ -112,7 +118,7 @@ What we would change: the first day is crowded. Ten repository tabs, four pull r
 
 **Say:**
 
-Payments. For the pull request feature itself, no payment is needed. It is free for individuals and for public repositories. GitHub earns around it.
+Thank you, Nazha. Payments. For the pull request feature itself, no payment is needed. It is free for individuals and for public repositories. GitHub earns around it.
 
 Team is 4 dollars per user per month, Enterprise is 21. Copilot is separate: free for Free and Student, then Pro at 10 dollars a month, Pro Plus at 39 and Max at 100. For organizations, Copilot Business is 19 dollars per seat and Enterprise is 39.
 
@@ -120,13 +126,7 @@ Where does free stop? Rules that force a review before a merge are free on publi
 
 How do people pay? A credit card for personal accounts, invoice and ACH for managed accounts, and an Azure subscription for organizations. PayPal is closed to new signups, and prepaid cards are not accepted.
 
-The limits: we read these prices from GitHub's own pages on 17 December, we did not pay anything, and we did not ask our interviewees about money. Mahadi will continue.
-
-## Mahadi
-
-**Slides 7, 8. About 150 seconds.**
-
-Hand over to Maruf at the end of slide 8: 'Maruf will finish with what our users told us.'
+The limits: we read these prices from GitHub's own pages on 17 December, we did not pay anything, and we did not ask our interviewees about money. Now the product canvas.
 
 ### Slide 7: Product canvas (item 3) (about 80 seconds)
 
@@ -146,11 +146,17 @@ Box 3, the core job: get a change reviewed and merged safely, with a record of w
 
 Box 4: a workflow tool. List, conversation, files changed, checks, merge, and now revert.
 
-Box 5, features. Must have: open, review, approve, merge. Should have: a turn signal, checks, and a way back after a bad merge. I will cover box 6 on the next slide.
+Box 5, features. Must have: open, review, approve, merge. Should have: a turn signal, checks, and a way back after a bad merge. Maruf will cover box 6 on the next slide.
 
 Box 7, money: free for the feature, paid per user and for Copilot. Nobody was asked, so this is still a hypothesis.
 
-Box 8, proof: time to first review, the share that gets reverted, and whether people knew their turn. We have not measured any of these.
+Box 8, proof: time to first review, the share that gets reverted, and whether people knew their turn. We have not measured any of these. Maruf will take it from here.
+
+## Maruf
+
+**Slides 8, 9. About 160 seconds.**
+
+You finish the talk. Stay on slide 9 for questions.
 
 ### Slide 8: Where AI fits (item 3, box 6) (about 70 seconds)
 
@@ -160,21 +166,15 @@ Box 8, proof: time to first review, the share that gets reverted, and whether pe
 
 **Say:**
 
-Box 6: where AI helps. On the page we found four places. A Chat with Copilot button in the header. An Ask about this diff button on every file. A Copilot summary in the description box, which is not in Copilot Free. And Copilot as a reviewer in the sidebar. It leaves comments marked High, Medium or Low, and it does not count as a required approval. We saw Copilot as a reviewer on our pull request 42.
+Thank you, Mahadi. I will cover box 6: where AI helps. On the page we found four places. A Chat with Copilot button in the header. An Ask about this diff button on every file. A Copilot summary in the description box, which is not in Copilot Free. And Copilot as a reviewer in the sidebar. It leaves comments marked High, Medium or Low, and it does not count as a required approval. We saw Copilot as a reviewer on our pull request 42.
 
 I want to be honest about what we did not test. We did not test what the header chat or Ask about this diff actually answers.
 
 A fifth place comes from the interviews, and it happens outside the page: all three people ask AI to fix comments and failed checks.
 
-And the last row matters most. AI never merges. A person approves and merges. One interviewee said Copilot does not always work well, which fits that design: AI offers, a person decides. Maruf will finish with what our users told us.
+And the last row matters most. AI never merges. A person approves and merges. One interviewee said Copilot does not always work well, which fits that design: AI offers, a person decides. Last, what our users told us.
 
-## Maruf
-
-**Slide 9. About 85 seconds.**
-
-You finish the talk. Stay on slide 9 for questions.
-
-### Slide 9: Three interviews (item 2) (about 85 seconds)
+### Slide 9: Three interviews (item 2) (about 90 seconds)
 
 **On the slide:** Three big counts: 3 of 3, 3 of 3, 2 of 3. The three roles we asked. A yellow bar with the limits.
 
@@ -182,7 +182,7 @@ You finish the talk. Stay on slide 9 for questions.
 
 **Say:**
 
-I did the interviews, so I will tell you what we heard. Three people, all outside our team: an author, a reviewer, and someone who reviews many pull requests. I asked each one about the last real time, not what they usually do.
+I did the interviews, so I will tell you what we heard, and it connects to everything you have just seen. Three people, all outside our team: an author, a reviewer, and someone who reviews many pull requests. I asked each one about the last real time, not what they usually do.
 
 Three out of three were told it was their turn, by an email, a mention on the pull request, or a friend. So our first guess, that people miss the signal, was wrong.
 
